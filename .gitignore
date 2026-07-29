@@ -1,0 +1,65 @@
+# ============================================================
+# .gitignore - Sistem Informasi Bengkel
+# ============================================================
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# IDE/Editor
+.vscode/
+.idea/
+*.idea/
+.project
+.classpath
+.settings/
+*.code-workspace
+
+# Logs
+*.log
+error.log
+access.log
+
+# Temp files
+tmp/
+temp/
+uploads/tmp/
+uploads/*.tmp
+
+# Database backup
+*.sql.gz
+*.sql.bak
+*.sql.old
+
+# Node (if any)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Vendor / Dependency (jika pakai composer)
+/vendor/
+composer.lock
+
+# Uploaded files
+/uploads/**
+!/uploads/.gitkeep
+
+# PHP errors
+PHP_errors.log
+php_error.log
+
+# Runtime
+/runtime/
+/cache/
+
